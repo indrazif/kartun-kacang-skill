@@ -24,9 +24,12 @@ Karakternya kartun kepala kacang 2D di dunia 3D yang penuh warna: garis tinta hi
 
 ## Cara beli
 
-1. Bayar lewat link pembayaran *(segera dibuka)*. Bisa pakai QRIS, transfer bank, atau e-wallet.
-2. Masukkan **username GitHub** kamu waktu checkout.
-3. Akses ke repo private berisi skill lengkapnya langsung dikirim ke GitHub kamu.
+[![Pesan via WhatsApp](https://img.shields.io/badge/Pesan%20via-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285779259153?text=Halo%2C%20saya%20mau%20beli%20Skill%20Kartun%20Kacang%20by.indra%20%28Rp30.000%29.%20Username%20GitHub%20saya%3A%20)
+
+1. Klik tombol **Pesan via WhatsApp** di atas, atau chat ke **0857-7925-9153**.
+2. Bayar **Rp30.000** lewat transfer atau QRIS (detailnya dikirim lewat WA).
+3. Kirim bukti bayar plus **username GitHub** kamu.
+4. Kamu bakal diundang ke repo private yang isinya skill lengkap. Cek email atau notifikasi GitHub kamu, terus klik **Accept invitation**.
 
 ## Ketentuan
 
