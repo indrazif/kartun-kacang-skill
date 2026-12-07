@@ -20,7 +20,7 @@ Karakternya kartun kepala kacang 2D di dunia 3D yang penuh warna: garis tinta hi
 
 ## Harga
 
-**Rp15.000** sekali bayar, berlaku selamanya.
+**Rp30.000** sekali bayar, berlaku selamanya.
 
 ## Cara beli
 
